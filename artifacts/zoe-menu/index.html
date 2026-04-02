@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
+    <title>ZOE Menu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <!-- Fixed language picker -->
+    <div class="lang-bar" id="lang-bar"></div>
+
+    <!-- Info modal mount -->
+    <div id="modal-wrap"></div>
+
+    <!-- EVENTI overlay mount -->
+    <div id="eventi-wrap"></div>
+
+    <!-- Lightbox mount -->
+    <div id="lb-wrap"></div>
+
+    <!-- Header -->
+    <div class="header">
+      <div class="header-bg"></div>
+      <img src="/logo.png" alt="ZOE" class="header-logo" />
+      <p class="header-tagline" id="header-tagline">Premium Bar &amp; Restaurant</p>
+      <button class="eventi-btn" id="eventi-btn">
+        <span class="eventi-btn-diamond">◆</span> EVENTI <span class="eventi-btn-diamond">◆</span>
+      </button>
+    </div>
+
+    <!-- Sticky category grid + sub-tabs -->
+    <div class="sticky-wrap">
+      <div class="category-grid" id="category-grid"></div>
+      <div class="sub-tabs-wrap">
+        <div class="sub-tabs" id="sub-tabs"></div>
+      </div>
+    </div>
+
+    <!-- Dynamic content area -->
+    <div id="content-mount"></div>
+
+    <!-- Footer -->
+    <div class="footer" id="footer"></div>
+
+    <script src="/script.js"></script>
+  </body>
+</html>
